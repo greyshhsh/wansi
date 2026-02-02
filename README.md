@@ -31,18 +31,6 @@
             <li>Arayat National High School S.Y 2019-2022</li>
             <li>Bitas Elementary School S.Y. 2018-2019</li>
         </ul>
-        
-        <h1><span style='font-size:30px;'>&#129430;</span> I Love </h1>
-        <hr>
-        <p>
-        <span style='font-size:10px;'>&#129430;</span> I love dinosaurs more than I love people, except for her. <span style='font-size:10px;'>&#127783;</span> I love rainy days. <span style='font-size:10px;'>&#127928;</span> I love music, I love singing and playing some intruments like guitar, piano, and ukelele.
-        <span style='font-size:10px;'>&#127912;</span> I love arts. 
-        </p>
-        <h1><span style='font-size:30px;'>&#129430;</span> My Projects</h1>
-        <hr>
-        <p>
-            <b>Midterm Task 1 -</b><a href="file:///C:/Users/Abigail/OneDrive/WS%20101/WS%20MIDTERMS/WSM1/wsm1.html"></a> 
-        </p>
 
     </body>
 </html>
